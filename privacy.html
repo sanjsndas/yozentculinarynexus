@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Yozent Culinary Nexus | Privacy & Data Ethics – Black & Yellow Kitchen</title>
+  <meta name="description" content="Privacy Policy of Yozent Culinary Nexus. Understand how we handle your data, culinary correspondence, and the Black & Yellow commitment to confidentiality and transparency.">
+  <meta name="keywords" content="Yozent privacy, culinary nexus data, black and yellow kitchen GDPR, Yozent cookie policy, data safety">
+  <meta name="author" content="Yozent Culinary Nexus">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #0a0a0a;
+      color: #f5e67b;
+      font-family: 'Segoe UI', 'Poppins', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Roboto', sans-serif;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --bg-dark: #000000;
+      --card-bg: #111111;
+      --yellow-primary: #facc15;
+      --yellow-soft: #ffde6e;
+      --yellow-accent: #ffb347;
+      --text-light: #fef9e3;
+      --border-glow: rgba(250, 204, 21, 0.3);
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+    }
+
+    /* header / hero */
+    .hero {
+      text-align: center;
+      padding: 2rem 1rem 1.5rem;
+      border-bottom: 2px solid var(--yellow-primary);
+      background: linear-gradient(145deg, #030303 0%, #1a1a0c 100%);
+      margin-bottom: 2rem;
+      border-radius: 0 0 48px 48px;
+    }
+
+    .logo {
+      font-size: 3rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #facc15, #ffdf7e);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+    .logo span {
+      color: #facc15;
+      background: none;
+      -webkit-background-clip: unset;
+      background-clip: unset;
+      text-shadow: none;
+    }
+    .tagline {
+      color: #e0c86b;
+      font-weight: 500;
+      margin-top: 0.5rem;
+      font-size: 1.1rem;
+    }
+
+    /* navigation menu */
+    .top-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.2rem;
+      margin: 1.8rem 0 1rem;
+      padding-bottom: 0.8rem;
+      border-bottom: 1px solid #3a3012;
+    }
+    .top-nav a {
+      color: #facc15;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 0.3rem 0.8rem;
+      border-radius: 40px;
+      transition: all 0.2s;
+      background: #1a1a08;
+      border: 1px solid #4a3e10;
+    }
+    .top-nav a:hover {
+      background: #facc15;
+      color: #000;
+      transform: translateY(-2px);
+      border-color: #facc15;
+    }
+
+    /* privacy main content */
+    .privacy-header {
+      text-align: center;
+      margin: 2rem 0 1rem;
+    }
+    .privacy-header h1 {
+      font-size: 2.8rem;
+      color: #ffde6e;
+      text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+    }
+    .privacy-badge {
+      display: inline-block;
+      background: #1f1b05;
+      padding: 0.3rem 1rem;
+      border-radius: 100px;
+      font-size: 0.8rem;
+      letter-spacing: 1px;
+      border: 1px solid #facc15;
+      margin-top: 0.5rem;
+    }
+
+    .policy-card {
+      background: #0f0f05;
+      border-radius: 42px;
+      padding: 2.2rem;
+      margin: 2rem 0;
+      border: 1px solid #3a3012;
+      box-shadow: 0 15px 25px -12px rgba(0,0,0,0.5);
+      transition: all 0.2s;
+    }
+    .policy-card:hover {
+      border-color: var(--yellow-primary);
+    }
+    .policy-card h2 {
+      font-size: 1.8rem;
+      margin: 1.5rem 0 1rem;
+      color: #facc15;
+      border-left: 4px solid #facc15;
+      padding-left: 1rem;
+    }
+    .policy-card h2:first-of-type {
+      margin-top: 0;
+    }
+    .policy-card h3 {
+      font-size: 1.3rem;
+      margin: 1.2rem 0 0.5rem;
+      color: #ffde6e;
+    }
+    .policy-card p, .policy-card li {
+      color: #f5e6b0;
+      margin-bottom: 0.8rem;
+      line-height: 1.6;
+    }
+    .policy-card ul, .policy-card ol {
+      margin: 0.8rem 0 1.2rem 2rem;
+    }
+    .policy-card li {
+      margin-bottom: 0.4rem;
+    }
+    .highlight-yellow {
+      color: #facc15;
+      font-weight: 500;
+    }
+    .data-commitment {
+      background: #1c1a09;
+      border-radius: 28px;
+      padding: 1.5rem;
+      margin: 1.8rem 0;
+      border-left: 8px solid #facc15;
+    }
+    hr.divider {
+      border-color: #4a3e1c;
+      margin: 1.5rem 0;
+    }
+
+    /* footer area */
+    .footer {
+      background: #050500;
+      margin-top: 3rem;
+      padding: 2rem 1rem;
+      border-top: 3px solid #facc15;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.9rem;
+    }
+    .footer-left p {
+      margin: 0.3rem 0;
+    }
+    .footer-privacy a {
+      color: #facc15;
+      text-decoration: none;
+      font-weight: 500;
+      margin: 0 0.5rem;
+      border-bottom: 1px dotted;
+    }
+    .footer-privacy a:hover {
+      color: white;
+    }
+    @media (max-width: 850px) {
+      .container {
+        padding: 0.8rem;
+      }
+      .logo { font-size: 2rem; }
+      .policy-card {
+        padding: 1.2rem;
+      }
+      .privacy-header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="hero">
+    <div class="logo">Yozent <span>Culinary Nexus</span></div>
+    <div class="tagline">⚡ Black & Yellow Alchemy • Where Bold Flavors Meet Dark Elegance ⚡</div>
+    <div style="font-size:0.85rem; margin-top: 0.7rem;">📜 Privacy & Data Sovereignty — Your Culinary Trust matters</div>
+  </div>
+
+  <!-- consistent navigation with contact hub -->
+  <div class="top-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="terms.html">Terms Of Privacy</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="cookies.html">Cookies Policy</a>
+  </div>
+
+  <!-- privacy policy main structure: comprehensive, legally-inspired but warm culinary tone, address/phone reiterated -->
+  <div class="privacy-header">
+    <h1>🔒 Nexus Privacy Codex</h1>
+    <div class="privacy-badge">Last updated: April 2026 | Yozent Culinary Nexus v.2</div>
+    <p style="max-width: 800px; margin: 1rem auto 0; color: #d9cf8b;">Your data is as sacred as our signature black garlic & golden saffron. Read our pledge to transparency, safety, and culinary confidentiality.</p>
+  </div>
+
+  <div class="policy-card">
+    <h2>📌 1. Who We Are</h2>
+    <p>Yozent Culinary Nexus (“Yozent”, “we”, “us”, or “our”) operates as a global gastronomy hub rooted in the Black & Yellow philosophy. Our headquarters are located at <span class="highlight-yellow">442 Blackfire Lane, Culinary District, NY 10014, USA</span>. For any privacy-related matters, you can reach our Data Protection Officer (Culinary Steward) via email <span class="highlight-yellow">privacy@yozent.kitchen</span> or call <span class="highlight-yellow">+1 (800) 992-YOZT (9678)</span>. This Privacy Policy explains how we collect, use, disclose, and safeguard your personal data when you interact with our website, contact forms, telephone inquiries, or culinary events.</p>
+    
+    <h2>🍽️ 2. Information We Collect</h2>
+    <p>We collect information that you voluntarily provide to us when expressing interest in our recipes, the Nexus contact portal, or other services:</p>
+    <ul>
+      <li><strong>Personal Identifiers:</strong> Full name, email address, phone number, and postal address (if you choose to share).</li>
+      <li><strong>Culinary Correspondence:</strong> Any message, recipe feedback, collaboration requests, or ingredient inquiries submitted via our contact form, email, or phone hotline.</li>
+      <li><strong>Technical Data:</strong> IP address, browser type, approximate geolocation (country/city level), and interaction with our website (analyzed to enhance user experience). We use essential cookies and analytics as described in our <a href="cookies.html" style="color:#facc15;">Cookies Policy</a>.</li>
+      <li><strong>Event & Workshop Registration Data:</strong> If you sign up for Yozent Nexus pop-ups or newsletters, we store necessary contact details for logistical communication.</li>
+    </ul>
+    
+    <h2>⚖️ 3. Legal Basis for Processing (GDPR & CCPA Alignment)</h2>
+    <p>Yozent Culinary Nexus processes your data based on:</p>
+    <ul>
+      <li><strong>Consent:</strong> When you fill out our contact form or subscribe to updates, you consent to our processing of your information to respond to your culinary queries.</li>
+      <li><strong>Legitimate Interests:</strong> Improving our recipes, maintaining secure website operations, and preventing fraud.</li>
+      <li><strong>Contractual Necessity:</strong> For fulfilling collaborative agreements, catering quotes, or personalized recipe delivery.</li>
+      <li><strong>Legal Obligations:</strong> To comply with applicable laws, such as record-keeping for tax or safety regulations.</li>
+    </ul>
+    <div class="data-commitment">
+      <p>✨ <strong>Black & Yellow Pledge:</strong> We never sell, rent, or trade your personal data to third parties for marketing. Your culinary secrets stay within the Nexus sanctum.</p>
+    </div>
+
+    <h2>📬 4. How We Use Your Information</h2>
+    <p>Your data helps us cultivate a richer gastronomic community:</p>
+    <ul>
+      <li>Respond to your messages, recipe requests, and collaboration proposals within 24–48 hours (Nexus response pledge).</li>
+      <li>Send occasional newsletters or exclusive Black & Yellow cooking guides (only if you opt-in). Each email includes an unsubscribe link.</li>
+      <li>Improve our website interface, personalize user experience, and analyze which recipes resonate most with our community.</li>
+      <li>Coordinate culinary events, masterclasses, and Yozent Nexus gatherings.</li>
+      <li>Maintain internal records for quality assurance and to resolve disputes.</li>
+    </ul>
+    
+    <h2>🌐 5. Sharing & Third-Party Disclosures</h2>
+    <p>We only share your personal information in limited scenarios:</p>
+    <ul>
+      <li><strong>Service Providers:</strong> Trusted third parties that help operate our website (secure hosting, email delivery, analytics). They are bound by strict confidentiality agreements and cannot use your data for any other purpose.</li>
+      <li><strong>Legal Compliance:</strong> If required by law, court order, or governmental regulation to protect Yozent’s rights or the safety of our community.</li>
+      <li><strong>Business Transfers:</strong> In the unlikely event of a merger, acquisition, or asset sale, your data may be transferred – we will notify you via prominent notice on our site.</li>
+    </ul>
+    <p>We do not incorporate third-party advertising networks or data brokers. Your information stays within the culinary nexus ecosystem.</p>
+
+    <h2>🔐 6. Data Security & Retention</h2>
+    <p>We implement industry-standard security measures – including encryption (SSL/TLS), restricted access to databases, and regular security audits – to protect your personal data from unauthorized access, alteration, or destruction. Contact form submissions are stored in a secure environment and messages are retained for <strong>two years</strong> to facilitate ongoing culinary conversations, after which they are anonymized or deleted, unless a longer retention period is required by law. Physical records (if any) are stored in locked facilities.</p>
+
+    <h2>🌍 7. Your Privacy Rights (Global Access)</h2>
+    <p>Regardless of your location, Yozent respects your rights over personal data:</p>
+    <ul>
+      <li><strong>Right to Access:</strong> Request a copy of the personal information we hold about you.</li>
+      <li><strong>Right to Rectification:</strong> Correct inaccurate or incomplete data.</li>
+      <li><strong>Right to Erasure (“Right to be Forgotten”):</strong> Ask us to delete your data, subject to legal exceptions.</li>
+      <li><strong>Right to Restrict Processing:</strong> Limit how we use your data.</li>
+      <li><strong>Right to Data Portability:</strong> Receive your data in a structured, machine-readable format.</li>
+      <li><strong>Right to Object:</strong> Opt-out of certain processing (e.g., direct marketing).</li>
+    </ul>
+    <p>To exercise any of these rights, please contact <span class="highlight-yellow">privacy@yozent.kitchen</span> or call +1 (800) 992-YOZT. We will respond within 30 days. You also have the right to lodge a complaint with your local supervisory authority (e.g., ICO in the UK or CNIL in France).</p>
+    
+    <h2>🍪 8. Cookies & Tracking Technologies</h2>
+    <p>Our site uses essential cookies for functionality and analytics cookies to measure engagement with recipe pages and the contact portal. You can manage cookie preferences via our <a href="cookies.html" style="color:#facc15;">Cookies Policy</a> or adjust your browser settings. We do not use invasive tracking. By continuing to use Yozent Culinary Nexus, you consent to our use of cookies as described.</p>
+    
+    <h2>👥 9. Children’s Privacy</h2>
+    <p>The Yozent Culinary Nexus is intended for a general audience and does not knowingly collect personal information from children under 13 years of age (or 16 under certain jurisdictions). If you are a parent or guardian and believe your child has provided us with data, please contact us immediately. We will delete such information promptly.</p>
+    
+    <h2>✉️ 10. International Data Transfers</h2>
+    <p>As a global nexus with headquarters in the United States and community worldwide, your data may be transferred to and processed in countries outside your own. However, we ensure adequate safeguards are in place, such as Standard Contractual Clauses (SCCs) or equivalent protections, to maintain the security and integrity of your personal information.</p>
+
+    <hr class="divider">
+    <h2>📞 11. How to Reach Our Privacy Guardian (DPO)</h2>
+    <p>For any privacy inquiries, data removal requests, or to update your preferences:</p>
+    <p>📍 <strong>Postal Address:</strong> Yozent Culinary Nexus – Data Stewardship, 442 Blackfire Lane, Culinary District, NY 10014, USA</p>
+    <p>📧 <strong>Privacy-specific email:</strong> privacy@yozent.kitchen (or general nexus@yozent.kitchen with “PRIVACY” in subject)</p>
+    <p>📞 <strong>Privacy hotline:</strong> +1 (800) 992-YOZT (9678) extension 42 (Mon–Fri, 10am–5pm EST).</p>
+    <div class="data-commitment" style="margin-top: 0;">
+      <p>⚡ <strong>Nexus Integrity Seal:</strong> We undergo yearly third-party privacy audits. Our commitment to the Black & Yellow code means your personal data is always treated with the same reverence as our ancestral spice blends.</p>
+    </div>
+    <h2>🔁 12. Updates to This Privacy Policy</h2>
+    <p>We may update this Privacy Codex occasionally to reflect legal changes or new features. Any material changes will be announced via a visible notice on our website or via email (for registered contacts). The "Last updated" date at the top indicates the latest revision. Continued use of Yozent Culinary Nexus after modifications indicates acceptance.</p>
+    <p style="margin-top: 1rem;"><em>This policy is part of the Yozent Culinary Nexus ecosystem, harmonizing with our Terms of Use and Cookies Policy. Bon appétit and data dignity.</em></p>
+  </div>
+
+  <!-- extra note contact + address and number (prominent duplication to meet user requirements and clarity) -->
+  <div style="background: #080803; border-radius: 32px; padding: 1.8rem; margin: 1rem 0; text-align: center; border: 1px solid #5a4a1a;">
+    <p style="color:#ffde6e; font-weight: 600;">🏛️ Yozent Nexus Headquarters – For any privacy inquiries or data removal requests, reach us directly:</p>
+    <p style="margin: 0.8rem 0;">📍 442 Blackfire Lane, Culinary District, NY 10014, USA   |   📞 +1 (800) 992-YOZT (9678)   |   ✉️ privacy@yozent.kitchen</p>
+    <p style="font-size: 0.85rem;">⚡ Your trust is the golden thread in our Black & Yellow tapestry. We treat every message, recipe submission, and culinary question with full confidentiality. ⚡</p>
+  </div>
+
+  <!-- address & contact consistency footer -->
+  <div class="footer">
+    <div class="footer-left">
+      <p>🏛️ <strong>Yozent Culinary Nexus</strong> — Global Gastronomy Hub</p>
+      <p>📍 442 Blackfire Lane, Culinary District, NY 10014, USA</p>
+      <p>📞 +1 (800) 992-YOZT (9678) | ✉️ nexus@yozent.kitchen</p>
+      <p>© 2026 Yozent Nexus — All recipes and privacy commitments are carved in culinary honor.</p>
+    </div>
+    <div class="footer-privacy">
+      <a href="privacy.html">📜 Privacy Policy</a> 
+      <a href="terms.html">⚖️ Terms</a>
+      <a href="cookies.html">🍪 Cookies</a>
+      <span style="color:#facc15;">⚡ Data protection empowered ⚡</span>
+    </div>
+  </div>
+  <div style="text-align: center; font-size: 0.7rem; color: #786e2e; margin-top: 1rem; margin-bottom: 1rem;">✦ Yozent Culinary Nexus – Where every byte respects the bond between chef and ingredient ✦</div>
+</div>
+
+<!-- simple interactive javascript to show that privacy contact options are working (just UI confirmation) -->
+<script>
+  (function() {
+    // Add small dynamical interaction for privacy email/call highlight (just making it clear that data rights are real)
+    const privacyEmailLink = document.querySelector('a[href^="mailto:privacy@yozent.kitchen"]');
+    if (!privacyEmailLink) {
+      // create small effect: ensure any email show alert for demonstration but not intrusive
+      const anyMail = document.querySelectorAll('a[href^="mailto:"]');
+      anyMail.forEach(link => {
+        link.addEventListener('click', (e) => {
+          // just let default happen, but we can show a subtle helper but do NOT override.
+          console.log('Mailto: privacy request initiated');
+        });
+      });
+    }
+    // optional consent reminder tooltip? not necessary but subtle.
+    const policyCard = document.querySelector('.policy-card');
+    if(policyCard) {
+      const rightsSection = policyCard.querySelector('h2:contains("Your Privacy Rights")');
+      if(!rightsSection) return;
+    }
+    // Provide an elegant popup for privacy rights queries to reassure users (soft)
+    const phoneNumbers = document.querySelectorAll('.footer p, .policy-card p, .data-commitment p');
+    // Add light copy effect? not needed.
+    console.log("Yozent Privacy Nexus loaded — data protection active");
+  })();
+</script>
+</body>
+</html>
